@@ -10,8 +10,7 @@ technical problem-solving with creativity and design.
 
 ## Education
 
-**Oregon State University**  
-B.S. in Computer Science (Post-Baccalaureate) — In Progress
+**Oregon State University** | B.S. in Computer Science (Post-Baccalaureate) — In Progress
 
 ## Technical Skills
 
@@ -19,43 +18,17 @@ B.S. in Computer Science (Post-Baccalaureate) — In Progress
 - **Web Development:** HTML, CSS, React, Node.js, Express
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, GitHub, VS Code, PyCharm, MySQL Workbench
-- **Fundamentals:** Data Structures, Algorithms, Database Design
 
 ## Featured Projects
 
-### [Peak Powerhouse](https://github.com/aadjamoglian/Peak-Powerhouse)
+**[Peak Powerhouse](https://github.com/aadjamoglian/Peak-Powerhouse)** — CS340 Team Project
 
-**CS340 — Collaborative Database Project**
+A relational database management system for a fitness organization, featuring database design, CRUD operations, and stored procedures.
 
-A relational database management system designed for a
-fitness organization.
+**Tech Stack:** Python, MySQL, SQL
 
-- Relational database design and ER modeling
-- Python and MySQL integration
-- CRUD operations and stored procedures
-- Database normalization and testing
-- Collaborative development using Git and GitHub
+**[Wedding Invitation Website](https://github.com/Min-DMM/wedding-invitation)** — CS290 Personal Project
 
-### [Wedding Invitation Website](https://github.com/Min-DMM/wedding-invitation)
+A responsive wedding website featuring an interactive RSVP form, real-time countdown, and a minimalist botanical design.
 
-**CS290 — Personal Portfolio Project**
-
-A responsive wedding invitation website that combines
-my creative background with front-end development.
-
-- HTML, CSS, and Vanilla JavaScript
-- Responsive design and interactive UI
-- Dynamic RSVP form and real-time countdown
-- Git version control and GitHub Pages deployment
-
-[View Live Demo](https://min-dmm.github.io/wedding-invitation/)
-
-## Currently Learning
-
-- Software Development
-- Database Systems
-- Data Structures and Algorithms
-
-## Connect with Me
-
-Based in the San Francisco Bay Area, California.
+**Tech Stack:** HTML, CSS, JavaScript | [Live Demo](https://min-dmm.github.io/wedding-invitation/)
