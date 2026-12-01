@@ -2,7 +2,6 @@
 # Hi, I'm Min!
 
 I'm a Computer Science student at Oregon State University,
-with a background in civil engineering and creative media.
 
 I'm interested in software development, database systems,
 and building practical applications. I enjoy combining
