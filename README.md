@@ -1,16 +1,61 @@
-## Hi there 👋
 
-<!--
-**Min-DMM/MIn-DMM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Min!
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Oregon State University,
+with a background in civil engineering and creative media.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software development, database systems,
+and building practical applications. I enjoy combining
+technical problem-solving with creativity and design.
+
+## Education
+
+**Oregon State University**  
+B.S. in Computer Science (Post-Baccalaureate) — In Progress
+
+## Technical Skills
+
+- **Languages:** Python, C++, JavaScript, SQL
+- **Web Development:** HTML, CSS, React, Node.js, Express
+- **Databases:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code, PyCharm, MySQL Workbench
+- **Fundamentals:** Data Structures, Algorithms, Database Design
+
+## Featured Projects
+
+### [Peak Powerhouse](https://github.com/aadjamoglian/Peak-Powerhouse)
+
+**CS340 — Collaborative Database Project**
+
+A relational database management system designed for a
+fitness organization.
+
+- Relational database design and ER modeling
+- Python and MySQL integration
+- CRUD operations and stored procedures
+- Database normalization and testing
+- Collaborative development using Git and GitHub
+
+### [Wedding Invitation Website](https://github.com/Min-DMM/wedding-invitation)
+
+**CS290 — Personal Portfolio Project**
+
+A responsive wedding invitation website that combines
+my creative background with front-end development.
+
+- HTML, CSS, and Vanilla JavaScript
+- Responsive design and interactive UI
+- Dynamic RSVP form and real-time countdown
+- Git version control and GitHub Pages deployment
+
+[View Live Demo](https://min-dmm.github.io/wedding-invitation/)
+
+## Currently Learning
+
+- Software Development
+- Database Systems
+- Data Structures and Algorithms
+
+## Connect with Me
+
+Based in the San Francisco Bay Area, California.
